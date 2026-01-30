@@ -1,0 +1,7 @@
+{
+  "command": "device.open",
+  "params": {
+    "deviceId": "serial0"
+  }
+}
+

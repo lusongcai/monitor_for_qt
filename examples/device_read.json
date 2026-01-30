@@ -1,0 +1,8 @@
+{
+  "command": "device.read",
+  "params": {
+    "deviceId": "serial0",
+    "maxSize": 1024
+  }
+}
+

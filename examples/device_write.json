@@ -1,0 +1,8 @@
+{
+  "command": "device.write",
+  "params": {
+    "deviceId": "serial0",
+    "data": "01 03 00 00 00 0A"
+  }
+}
+
